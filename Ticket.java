@@ -2,6 +2,7 @@ package Movie_Seat;
 import java.util.*;
 public class Ticket{
 public static void main(String[] args){
+    System.out.println("MultiThreading");
     Scanner sc=new Scanner(System.in);
      System.out.println("");
     System.out.println("[0] --> Avaliable Seats ");
